@@ -1,0 +1,26 @@
+body {
+    background-color: chocolate;
+}
+
+
+#calc {
+    position: relative;
+    top: 180px;
+    left:20px;
+    
+    
+
+}
+
+#desc {
+    position: relative;
+    top: 300px;
+    text-align: right;
+    right: 20px;
+}
+
+#result {
+    left:20px;
+    top:290px;
+    color:blue;
+}
